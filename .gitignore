@@ -21,3 +21,5 @@ Thumbs.db
 
 # Streamlit
 .streamlit/secrets.toml
+
+!data/processed/inscripciones_mensuales.csv
