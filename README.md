@@ -2,6 +2,8 @@
 
 > Analysis and forecasting of new vehicle registrations in Argentina using public data from the DNRPA (National Motor Vehicle Registry).
 
+**🔗 Live app: [mercado-0km-argentina.streamlit.app](https://mercado-0km-argentina.streamlit.app)**
+
 ![App — forecast view](images/app_forecast.png)
 
 ---
@@ -69,7 +71,7 @@ The app also includes a province ranking with market share for each year.
 - [x] **v1** — Analysis tab: yearly totals, seasonality, province ranking and market share
 - [x] **v2** — Forecasting: SARIMA vs. seasonal naive baseline, 12-month backtest (MAPE, MAE)
 - [ ] **v2.1** — Rolling-origin backtest and more models
-- [ ] **v3** — Streamlit app deployed on Streamlit Community Cloud
+- [x] **v3** — Streamlit app deployed on Streamlit Community Cloud
 
 ---
 
